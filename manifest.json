@@ -3,12 +3,12 @@
   "id": "BetterSongList-PlayCount",
   "name": "BetterSongList PlayCount Sort",
   "author": "Ruirize",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Adds a \"Play Count\" sort for BetterSongList!",
-  "gameVersion": "1.37.4",
+  "gameVersion": "1.47.0",
   "dependsOn": {
     "BSIPA": "^4.3.2",
-    "BetterSongList": "^0.4.1"
+    "BetterSongList": "^0.4.3"
   },
   "links": {
     "project-home": "https://github.com/SteffanDonal/BeatSaber-BetterSongList-PlayCount",

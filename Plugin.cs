@@ -6,7 +6,7 @@ using System.Runtime.InteropServices;
 using IPALogger = IPA.Logging.Logger;
 
 [assembly: AssemblyTitle("BetterSongList PlayCount Sort")]
-[assembly: AssemblyFileVersion("1.0.0")]
+[assembly: AssemblyFileVersion("1.0.1")]
 [assembly: AssemblyCopyright("MIT License - Copyright © 2024 Steffan Donal")]
 
 [assembly: Guid("f1378c34-e815-4e04-9471-8be443b18e96")]

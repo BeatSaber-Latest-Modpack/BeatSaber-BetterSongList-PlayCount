@@ -49,7 +49,7 @@ namespace PlayCount
             return song
                 .GetBeatmapKeys()
                 .Select(GetPlayCountForKey)
-                .Aggregate((a, b) => a + b);
+                .Sum();
         }
 
         IDictionary<BeatmapKey, PlayerLevelStatsData> PlayerLevelStatsData
@@ -57,7 +57,7 @@ namespace PlayCount
             get
             {
                 if (playerDataModel == null)
-                    playerDataModel = UnityEngine.Object.FindObjectOfType<PlayerDataModel>();
+                    playerDataModel = UnityEngine.Object.FindAnyObjectByType<PlayerDataModel>();
 
                 return playerDataModel?.playerData?.levelsStatsData;
             }
