@@ -57,7 +57,7 @@ namespace PlayCount
             get
             {
                 if (playerDataModel == null)
-                    playerDataModel = UnityEngine.Object.FindObjectOfType<PlayerDataModel>();
+                    playerDataModel = UnityEngine.Object.FindAnyObjectByType<PlayerDataModel>();
 
                 return playerDataModel?.playerData?.levelsStatsData;
             }
