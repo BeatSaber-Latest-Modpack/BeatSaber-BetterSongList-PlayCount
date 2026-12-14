@@ -49,7 +49,7 @@ namespace PlayCount
             return song
                 .GetBeatmapKeys()
                 .Select(GetPlayCountForKey)
-                .Aggregate((a, b) => a + b);
+                .Sum();
         }
 
         IDictionary<BeatmapKey, PlayerLevelStatsData> PlayerLevelStatsData
